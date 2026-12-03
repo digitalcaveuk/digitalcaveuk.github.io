@@ -1,0 +1,30 @@
+group,name,sites_checked,did_not_work,lapsed_domains,working_sites,broken_or_failing_basic_check,working_not_mobile_ready,working_no_https,working_copyright_2023_or_older,working_slower_than_5s
+region,Coventry and Warwickshire (all sites checked),1040,227,104,813,400,53,31,52,54
+town,Warwickshire (other),250,46,19,204,79,10,9,5,13
+town,Leamington Spa,161,33,17,128,62,5,3,10,14
+town,Stratford-upon-Avon,146,34,16,112,58,9,2,10,4
+town,Rugby,136,39,16,97,55,4,4,8,1
+town,Warwick,132,30,13,102,56,14,4,7,6
+town,Coventry,129,28,12,101,57,4,9,8,9
+town,Kenilworth,56,14,8,42,25,4,0,2,6
+town,Nuneaton,27,2,2,25,7,3,0,2,1
+industry,Restaurant,105,26,14,79,53,6,9,8,6
+industry,Pub,88,25,11,63,39,5,3,4,3
+industry,Hairdresser,52,16,10,36,20,1,2,3,0
+industry,Cafe,42,13,4,29,20,2,0,3,3
+industry,Takeaway,35,11,6,24,22,7,2,3,0
+industry,Beauty salon,33,9,3,24,13,1,1,2,1
+industry,Estate agent,30,7,3,23,9,0,1,1,0
+industry,Childcare,28,6,3,22,12,0,1,1,4
+industry,Clothes,27,4,2,23,6,1,0,0,1
+industry,Hotel,25,5,3,20,6,0,0,1,0
+industry,Guest House,24,12,8,12,15,3,1,0,0
+industry,Car garage / MOT,24,6,2,18,9,1,0,1,1
+industry,Doctor,21,0,0,21,3,3,0,0,0
+industry,Dentist,20,3,1,17,8,0,2,1,2
+industry,Company,18,5,1,13,8,0,0,0,3
+industry,Clinic,16,2,2,14,5,1,0,2,0
+industry,Jewelry,16,1,1,15,1,0,0,0,0
+industry,Golf Course,16,1,0,15,1,0,0,0,0
+industry,Sports Centre,15,3,1,12,3,0,0,0,0
+industry,Fitness Centre,15,1,0,14,4,1,0,0,2
