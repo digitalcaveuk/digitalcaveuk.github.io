@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website security basics for small business owners: ten checks you can do yourself | DigitalCave</title>
+<meta name="description" content="Most small business website break-ins use ordinary weaknesses: an old plugin, a reused password, an admin account nobody remembers.">
+<meta name="author" content="Rocky V">
+<link rel="canonical" href="https://digitalcaveuk.github.io/website-security-ten-checks/">
+<link rel="icon" href="../favicon.png" type="image/png">
+<meta property="og:title" content="Website security basics for small business owners: ten checks you can do yourself">
+<meta property="og:description" content="Most small business website break-ins use ordinary weaknesses: an old plugin, a reused password, an admin account nobody remembers.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://digitalcaveuk.github.io/website-security-ten-checks/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Website security basics for small business owners: ten checks you can do yourself", "description": "Most small business website break-ins use ordinary weaknesses: an old plugin, a reused password, an admin account nobody remembers.", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "en-GB", "mainEntityOfPage": "https://digitalcaveuk.github.io/website-security-ten-checks/", "author": {"@type": "Person", "name": "Rocky V", "jobTitle": "Head of Operations", "worksFor": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}, "publisher": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}</script>
+<style>
+  :root {
+    --navy: #0b1a33;
+    --navy-2: #13284d;
+    --blue: #0086cb;
+    --blue-dark: #006aa1;
+    --ink: #1c2533;
+    --muted: #4a5568;
+    --line: #dfe5ee;
+    --paper: #ffffff;
+    --soft: #f4f7fb;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  a { color: var(--blue-dark); }
+  a:hover { color: var(--navy); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  .skip { position: absolute; left: -999px; top: 8px; background: #fff; padding: 8px 12px; z-index: 10; }
+  .skip:focus { left: 8px; }
+
+  .site-header { background: var(--navy); }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .site-header img { height: 34px; width: auto; display: block; }
+  .site-header nav a { color: #dce7f5; text-decoration: none; font-size: 15px; margin-left: 20px; }
+  .site-header nav a:hover { color: #fff; }
+
+  .hero { background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; padding: 64px 0 76px; }
+  .eyebrow { display: inline-block; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #9fd3f0; margin: 0 0 14px; }
+  .hero h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.15; margin: 0 0 18px; max-width: 760px; }
+  .hero p { font-size: 19px; color: #d6e2f1; max-width: 720px; margin: 0 0 28px; }
+  .btn { display: inline-block; background: var(--blue); color: #fff; text-decoration: none; padding: 12px 22px; border-radius: 6px; font-weight: 600; }
+  .btn:hover { background: #fff; color: var(--navy); }
+
+  section { padding: 64px 0; }
+  h2 { font-size: clamp(24px, 3.4vw, 32px); line-height: 1.25; margin: 0 0 12px; color: var(--navy); }
+  .lead { color: var(--muted); max-width: 700px; margin: 0 0 32px; }
+
+  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .service { border: 1px solid var(--line); border-top: 4px solid var(--blue); border-radius: 8px; padding: 24px; background: #fff; display: flex; flex-direction: column; }
+  .service h3 { margin: 0 0 10px; font-size: 20px; color: var(--navy); }
+  .service p { margin: 0 0 18px; color: var(--muted); font-size: 16px; flex: 1; }
+  .service a { font-weight: 600; }
+
+  .why { background: var(--soft); }
+  .why ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 28px; }
+  .why li { padding-left: 28px; position: relative; }
+  .why li::before { content: ""; position: absolute; left: 0; top: 9px; width: 12px; height: 12px; border-radius: 50%; background: var(--blue); }
+
+  .contact address { font-style: normal; font-size: 18px; }
+  .contact address p { margin: 0 0 8px; }
+
+  .site-footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 14px; color: var(--muted); }
+
+  @media (max-width: 820px) {
+    .services { grid-template-columns: 1fr; }
+    .why ul { grid-template-columns: 1fr; }
+    .site-header nav { display: none; }
+    .hero { padding: 48px 0 56px; }
+    section { padding: 48px 0; }
+  }
+  .article { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  .article h1 { font-size: clamp(28px, 4.4vw, 40px); line-height: 1.2; color: var(--navy); margin: 0 0 12px; }
+  .byline { color: var(--muted); font-size: 15px; margin: 0 0 24px; }
+  .answer { background: var(--soft); border-left: 4px solid var(--blue); padding: 16px 20px; border-radius: 6px; margin: 0 0 28px; }
+  .article h2 { margin-top: 36px; }
+  .article li { margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a href="../"><img src="../logo.svg" alt="DigitalCave" width="182" height="34"></a>
+    <nav aria-label="Main"><a href="../">Home</a><a href="../#guides">Guides</a></nav>
+  </div>
+</header>
+<main id="main" class="article">
+<h1>Website security basics for small business owners: ten checks you can do yourself</h1>
+<p class="byline">By Rocky V, Head of Operations at DigitalCave · 22 December 2026</p>
+<p>Most small business website break-ins use ordinary weaknesses: an old plugin, a reused password, an admin account nobody remembers. Ten checks, none of which need a developer, close most of those gaps.</p>
+<h2>The ten checks</h2>
+<ol>
+<li><strong>Update everything.</strong> Core software, themes and plugins. Turn on automatic updates where the platform allows it.</li>
+<li><strong>Delete what you do not use.</strong> Unused plugins and old themes still get attacked.</li>
+<li><strong>Use unique passwords.</strong> A password manager makes this easy. Never reuse the email password for the website.</li>
+<li><strong>Turn on two step login</strong> for the site admin and for the email account used to reset passwords.</li>
+<li><strong>List your admin users.</strong> Remove former staff and old agency accounts.</li>
+<li><strong>Check backups exist and restore.</strong> A backup you have never restored is a hope, not a plan.</li>
+<li><strong>Look for the padlock</strong> on every page, including the checkout and contact form.</li>
+<li><strong>Limit login attempts</strong> or add a security plugin that does it for you.</li>
+<li><strong>Keep a record of who holds the domain and hosting logins,</strong> and renew them with a card that has not expired.</li>
+<li><strong>Know what to do if something looks wrong:</strong> who to call, how to restore, and how to tell customers.</li>
+</ol>
+<h2>A good second source</h2>
+<p>The National Cyber Security Centre publishes a free <a href="https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security">small business guide</a> that covers backups, passwords and phishing in short steps.</p>
+<h2>Make it routine</h2>
+<p>Put the ten checks in your calendar once a quarter. They take under an hour.</p>
+<p>If you want a second pair of eyes on the build as well, our team at <a href="https://digitalcave.uk/web-design-service-birmingham">DigitalCave's web design service</a> can walk you through what we look at.</p>
+<p><em>Rocky V is Head of Operations at DigitalCave, an all-in-one web design, SEO and digital marketing agency in the West Midlands, serving Birmingham, Coventry and the UK.</em></p>
+<p><a href="../">Back to DigitalCave guides</a></p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 DigitalCave. Written by Rocky V for DigitalCave, an all-in-one web design, SEO and digital marketing agency based in the West Midlands, serving Birmingham, Coventry and the UK.</p>
+  </div>
+</footer>
+</body>
+</html>
