@@ -66,7 +66,7 @@
 </ul>
 <h2>Method and limits</h2>
 <ul>
-<li><strong>What was checked:</strong> the homepage of each business website listed on <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, fetched like a normal browser in two passes. Named businesses only, no national chains, one site per web host.</li>
+<li><strong>What was checked:</strong> the homepage of each business website listed on <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, fetched like a normal browser; any that failed to load was checked a second time, more slowly and with fresh DNS (for a missing page, at the site home address). Named businesses only, no national chains, one site per web host.</li>
 <li><strong>Did not work at all:</strong> domain no longer exists, site down, homepage missing (404 or 410), server error (5xx), parked page, or blank page.</li>
 <li><strong>Broken or failing a basic check:</strong> did not work at all, or loaded but had no HTTPS, was not set up for mobile, showed a copyright year of 2023 or older, or took more than 5 seconds to load.</li>
 <li><strong>Samples:</strong> 1,867 sites (West Midlands, one collection date of 26 October 2026) and 1,040 sites (Coventry and Warwickshire, 3 December 2026). Sites that block automated visitors were excluded.</li>
