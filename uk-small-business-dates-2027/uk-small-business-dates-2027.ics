@@ -1,0 +1,789 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DigitalCave//UK small business dates 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UK small business dates for 2027
+BEGIN:VEVENT
+UID:newyear-2027-01-01@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day bank holiday
+DESCRIPTION:Check your special hours for the day are right. Take Christmas 
+ banners and offers down.\nOn the day.\nWho it affects: All businesses.\nSo
+ urce: https://www.gov.uk/bank-holidays\nFrom https://digitalcaveuk.github.
+ io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 Dec
+ ember 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sco-2jan-2027-01-04@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:2nd January bank holiday (substitute day) (Scotland)
+DESCRIPTION:Set special hours on your Google Business Profile\, even if unc
+ hanged\, and remove any website notice afterwards.\nStart 2 weeks before\,
+  by 21 December 2026.\nWho it affects: Businesses in or serving Scotland.\
+ nSource: https://www.gov.uk/bank-holidays\nFrom https://digitalcaveuk.gith
+ ub.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 
+ December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:poa-jan-2027-01-31@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:First payment on account deadline
+DESCRIPTION:Check your HMRC bill and put the money aside. Nothing to change
+  on your website.\nStart 4 weeks before\, by 3 January.\nWho it affects: S
+ elf Assessment taxpayers who make payments on account.\nSource: https://ww
+ w.gov.uk/understand-self-assessment-bill/payments-on-account\nFrom https:/
+ /digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, Digita
+ lCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-jan-2027-01-31@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Self Assessment online return and payment deadline
+DESCRIPTION:File and pay early. Accountants and bookkeepers: publish a remi
+ nder page with your last date for records.\nStart 4 weeks before\, by 3 Ja
+ nuary.\nWho it affects: Self Assessment taxpayers.\nSource: https://www.go
+ v.uk/self-assessment-tax-returns/deadlines\nFrom https://digitalcaveuk.git
+ hub.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31
+  December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lunar-2027-02-06@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Lunar New Year
+DESCRIPTION:Publish your menu\, offer or event page and booking details. Ad
+ d an event post to your Business Profile.\nStart 4 weeks before\, by 9 Jan
+ uary.\nWho it affects: Restaurants\, cafes\, caterers and food shops\, gif
+ t shops and venues.\nSource: https://www.gov.hk/en/about/abouthk/holiday/2
+ 027.htm\nFrom https://digitalcaveuk.github.io/uk-small-business-dates-2027
+ / (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mtd-q3-2027-02-07@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Quarterly update deadline: Making Tax Digital (2026 to 2027\, third
+  update)
+DESCRIPTION:Bring digital records up to date and send the update from your 
+ software.\nStart 2 weeks before\, by 24 January.\nWho it affects: Sole tra
+ ders and landlords using Making Tax Digital for Income Tax.\nSource: https
+ ://www.gov.uk/guidance/use-making-tax-digital-for-income-tax/send-quarterl
+ y-updates\nFrom https://digitalcaveuk.github.io/uk-small-business-dates-20
+ 27/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ramadan-2027-02-08@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ramadan expected to begin (depends on the moon)
+DESCRIPTION:If your hours change\, update your Business Profile and website
+ . Say when the last orders are.\nStart 4 weeks before\, by 11 January.\nWh
+ o it affects: Restaurants\, cafes\, caterers and food shops\, retailers an
+ d employers.\nSource: https://www.leedsbeckett.ac.uk/-/media/files/our-uni
+ versity/equality-and-inclusion/edi-calendar-print-version.pdf\nFrom https:
+ //digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, Digit
+ alCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valentine-2027-02-14@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Valentine's Day
+DESCRIPTION:Put the booking or last order date on the page. Start adverts e
+ arly\, as review can take longer than a day.\nStart 6 weeks before\, by 3 
+ January.\nWho it affects: Shops\, online sellers and gift services\, resta
+ urants\, florists and salons.\nSource: https://www.gca.cards/events/catego
+ ry/industry-events/card-sending-occasions/\nFrom https://digitalcaveuk.git
+ hub.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31
+  December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ht-feb-2027-02-15@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:February half term (Birmingham and Coventry council schools)
+DESCRIPTION:Publish holiday activities\, hours and booking links. Check the
+  booking form on a phone.\nStart 4 weeks before\, by 18 January.\nWho it a
+ ffects: Family\, leisure\, childcare and retail businesses.\nSource: https
+ ://www.birmingham.gov.uk/info/20014/schools_and_learning/685/school_term_d
+ ates\nFrom https://digitalcaveuk.github.io/uk-small-business-dates-2027/ (
+ CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mothering-2027-03-07@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Mothering Sunday
+DESCRIPTION:Add a gift or booking page with the last order date. Schedule a
+ n offer post. Take both down on 8 March.\nStart 6 weeks before\, by 24 Jan
+ uary.\nWho it affects: Shops\, online sellers and gift services\, restaura
+ nts\, florists and salons.\nSource: https://www.churchofengland.org/liturg
+ y/common-worship/calendar-and-date-easter-and-other-variable-dates\nFrom h
+ ttps://digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, 
+ DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-fitr-2027-03-09@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:Eid al-Fitr expected (depends on the moon)
+DESCRIPTION:Prepare opening hours and order cut-off dates now\, and confirm
+  the day once announced.\nStart 3 weeks before\, by 16 February.\nWho it a
+ ffects: Restaurants\, cafes\, caterers and food shops\, clothing\, gift sh
+ ops and employers.\nSource: https://www.leedsbeckett.ac.uk/-/media/files/o
+ ur-university/equality-and-inclusion/edi-calendar-print-version.pdf\nFrom 
+ https://digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\,
+  DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stpatrick-2027-03-17@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:St Patrick's Day bank holiday (Northern Ireland)
+DESCRIPTION:Set special hours on your Google Business Profile\, even if unc
+ hanged\, and remove any website notice afterwards.\nStart 2 weeks before\,
+  by 3 March.\nWho it affects: Businesses in or serving Northern Ireland.\n
+ Source: https://www.gov.uk/bank-holidays\nFrom https://digitalcaveuk.githu
+ b.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 D
+ ecember 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holi-2027-03-22@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270324
+SUMMARY:Holi
+DESCRIPTION:Publish event or offer details. Dates can differ by a day\, so 
+ ask your local community.\nStart 3 weeks before\, by 1 March.\nWho it affe
+ cts: Restaurants\, cafes\, caterers and food shops\, event and clothing bu
+ sinesses.\nSource: https://www.leedsbeckett.ac.uk/-/media/files/our-univer
+ sity/equality-and-inclusion/edi-calendar-print-version.pdf\nFrom https://d
+ igitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalC
+ ave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:goodfriday-2027-03-26@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday bank holiday
+DESCRIPTION:Set special hours for each day of the Easter weekend. Tell cust
+ omers about delivery and reply times.\nStart 2 weeks before\, by 12 March.
+ \nWho it affects: All businesses.\nSource: https://www.gov.uk/bank-holiday
+ s\nFrom https://digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC 
+ BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:easter-hol-2027-03-26@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270410
+SUMMARY:School Easter holiday (Birmingham and Coventry council schools)
+DESCRIPTION:Publish holiday sessions and hours. Start adverts before parent
+ s make plans.\nStart 5 weeks before\, by 19 February.\nWho it affects: Fam
+ ily\, leisure\, childcare and retail businesses.\nSource: https://www.cove
+ ntry.gov.uk/schools-schooling/school-term-dates/print\nFrom https://digita
+ lcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave).
+  Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:clocks-fwd-2027-03-28@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Clocks go forward 1 hour (1am)
+DESCRIPTION:Check scheduled posts\, booking slots and timers. Update evenin
+ g or summer hours if they change.\nStart 1 week before\, by 21 March.\nWho
+  it affects: Businesses with outdoor or evening trade.\nSource: https://ww
+ w.gov.uk/when-do-the-clocks-change\nFrom https://digitalcaveuk.github.io/u
+ k-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 Decembe
+ r 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:easter-2027-03-28@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday
+DESCRIPTION:Say clearly whether you are open. Put Easter order deadlines on
+  product pages.\nStart 4 weeks before\, by 28 February.\nWho it affects: S
+ hops\, online sellers and gift services\, food and leisure businesses.\nSo
+ urce: https://www.churchofengland.org/liturgy/common-worship/calendar-and-
+ date-easter-and-other-variable-dates\nFrom https://digitalcaveuk.github.io
+ /uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 Decem
+ ber 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eastermon-2027-03-29@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Easter Monday bank holiday (England\, Wales\, NI)
+DESCRIPTION:Set special hours on your Google Business Profile\, even if unc
+ hanged\, and remove any website notice afterwards.\nStart 2 weeks before\,
+  by 15 March.\nWho it affects: All businesses.\nSource: https://www.gov.uk
+ /bank-holidays\nFrom https://digitalcaveuk.github.io/uk-small-business-dat
+ es-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tax-end-2027-04-05@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Tax year 2026 to 2027 ends
+DESCRIPTION:Gather records and receipts. Employers: the final payroll repor
+ t is due on or before the last payday.\nStart 3 weeks before\, by 15 March
+ .\nWho it affects: Sole traders\, landlords and employers.\nSource: https:
+ //www.gov.uk/payroll-annual-reporting\nFrom https://digitalcaveuk.github.i
+ o/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 Dece
+ mber 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mtd-start-2027-04-06@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Making Tax Digital for Income Tax starts if 2025 to 2026 qualifying
+  income was over £30\,000
+DESCRIPTION:GOV.UK says to sign up before 6 April 2027. Choose compatible s
+ oftware first.\nStart 8 weeks before\, by 9 February.\nWho it affects: Sol
+ e traders and landlords over the £30\,000 threshold.\nSource: https://www
+ .gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-f
+ or-income-tax\nFrom https://digitalcaveuk.github.io/uk-small-business-date
+ s-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tax-start-2027-04-06@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:New tax year begins
+DESCRIPTION:Update payroll records and software. Check any rates\, terms or
+  allowances quoted on your website.\nStart 2 weeks before\, by 23 March.\n
+ Who it affects: Employers and sole traders.\nSource: https://www.gov.uk/pa
+ yroll-annual-reporting\nFrom https://digitalcaveuk.github.io/uk-small-busi
+ ness-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vaisakhi-2027-04-14@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Vaisakhi
+DESCRIPTION:Publish event\, menu or order details and set any special hours
+ .\nStart 3 weeks before\, by 24 March.\nWho it affects: Restaurants\, cafe
+ s\, caterers and food shops\, event and clothing businesses.\nSource: http
+ s://www.leedsbeckett.ac.uk/-/media/files/our-university/equality-and-inclu
+ sion/edi-calendar-print-version.pdf\nFrom https://digitalcaveuk.github.io/
+ uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 Decemb
+ er 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:may1-2027-05-03@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Early May bank holiday
+DESCRIPTION:Set special hours on your Google Business Profile\, even if unc
+ hanged\, and remove any website notice afterwards.\nStart 2 weeks before\,
+  by 19 April.\nWho it affects: All businesses.\nSource: https://www.gov.uk
+ /bank-holidays\nFrom https://digitalcaveuk.github.io/uk-small-business-dat
+ es-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mtd-q4-2027-05-07@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Quarterly update deadline: Making Tax Digital (2026 to 2027\, fourt
+ h update)
+DESCRIPTION:Send the update from your software after checking the totals.\n
+ Start 2 weeks before\, by 23 April.\nWho it affects: Sole traders and land
+ lords using Making Tax Digital for Income Tax.\nSource: https://www.gov.uk
+ /guidance/use-making-tax-digital-for-income-tax/send-quarterly-updates\nFr
+ om https://digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.
+ 0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-adha-2027-05-17@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Eid al-Adha expected (depends on the moon)
+DESCRIPTION:Publish order cut-off dates and hours\, then confirm the day on
+ ce announced.\nStart 3 weeks before\, by 26 April.\nWho it affects: Restau
+ rants\, cafes\, caterers and food shops\, butchers\, clothing shops and em
+ ployers.\nSource: https://www.leedsbeckett.ac.uk/-/media/files/our-univers
+ ity/equality-and-inclusion/edi-calendar-print-version.pdf\nFrom https://di
+ gitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCa
+ ve). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:p60-2027-05-31@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline to give employees their P60
+DESCRIPTION:Produce P60s from your payroll software and check staff can get
+  them.\nStart 2 weeks before\, by 17 May.\nWho it affects: Employers runni
+ ng payroll.\nSource: https://www.gov.uk/payroll-annual-reporting\nFrom htt
+ ps://digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, Di
+ gitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spring-2027-05-31@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Spring bank holiday
+DESCRIPTION:Set special hours on your Google Business Profile\, even if unc
+ hanged\, and remove any website notice afterwards.\nStart 2 weeks before\,
+  by 17 May.\nWho it affects: All businesses.\nSource: https://www.gov.uk/b
+ ank-holidays\nFrom https://digitalcaveuk.github.io/uk-small-business-dates
+ -2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ht-may-2027-05-31@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270605
+SUMMARY:May half term (Birmingham and Coventry council schools)
+DESCRIPTION:Publish half term hours\, activities and booking links.\nStart 
+ 4 weeks before\, by 3 May.\nWho it affects: Family\, leisure\, childcare a
+ nd retail businesses.\nSource: https://www.birmingham.gov.uk/info/20014/sc
+ hools_and_learning/685/school_term_dates\nFrom https://digitalcaveuk.githu
+ b.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 D
+ ecember 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:father-2027-06-20@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Father's Day
+DESCRIPTION:Add a gift or booking page with the last order date. Take it do
+ wn on 21 June.\nStart 6 weeks before\, by 9 May.\nWho it affects: Shops\, 
+ online sellers and gift services\, restaurants and experience providers.\n
+ Source: https://www.gca.cards/events/category/industry-events/card-sending
+ -occasions/\nFrom https://digitalcaveuk.github.io/uk-small-business-dates-
+ 2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:p11d-2027-07-06@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:P11D and P11D(b) deadline
+DESCRIPTION:Report expenses and benefits to HMRC and give employees a copy.
+ \nStart 4 weeks before\, by 8 June.\nWho it affects: Employers providing e
+ xpenses or benefits.\nSource: https://www.gov.uk/employer-reporting-expens
+ es-benefits/deadlines\nFrom https://digitalcaveuk.github.io/uk-small-busin
+ ess-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boyne-2027-07-12@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Battle of the Boyne (Orangemen's Day) bank holiday (Northern Irelan
+ d)
+DESCRIPTION:Set special hours on your Google Business Profile\, even if unc
+ hanged\, and remove any website notice afterwards.\nStart 2 weeks before\,
+  by 28 June.\nWho it affects: Businesses in or serving Northern Ireland.\n
+ Source: https://www.gov.uk/bank-holidays\nFrom https://digitalcaveuk.githu
+ b.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 D
+ ecember 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:class1a-2027-07-22@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Pay Class 1A National Insurance (19 July if paying by cheque)
+DESCRIPTION:Pay in time for the money to reach HMRC. Nothing to change on y
+ our website.\nStart 2 weeks before\, by 8 July.\nWho it affects: Employers
+  who owe Class 1A.\nSource: https://www.gov.uk/employer-reporting-expenses
+ -benefits/deadlines\nFrom https://digitalcaveuk.github.io/uk-small-busines
+ s-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-hol-2027-07-22@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270902
+SUMMARY:School summer holidays (Birmingham and Coventry council schools)
+DESCRIPTION:Publish summer hours\, activities and prices early. Note any cl
+ osure weeks on your site and profile.\nStart 8 weeks before\, by 27 May.\n
+ Who it affects: Family\, leisure\, childcare and retail businesses.\nSourc
+ e: https://www.coventry.gov.uk/schools-schooling/school-term-dates/print\n
+ From https://digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 
+ 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:poa-jul-2027-07-31@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Second payment on account deadline
+DESCRIPTION:Set the money aside in advance. It falls on a Saturday\, so all
+ ow time for payment.\nStart 4 weeks before\, by 3 July.\nWho it affects: S
+ elf Assessment taxpayers who make payments on account.\nSource: https://ww
+ w.gov.uk/understand-self-assessment-bill/payments-on-account\nFrom https:/
+ /digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, Digita
+ lCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sco-summer-2027-08-02@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Summer bank holiday (Scotland) (Scotland)
+DESCRIPTION:Set special hours on your Google Business Profile\, even if unc
+ hanged\, and remove any website notice afterwards.\nStart 2 weeks before\,
+  by 19 July.\nWho it affects: Businesses in or serving Scotland.\nSource: 
+ https://www.gov.uk/bank-holidays\nFrom https://digitalcaveuk.github.io/uk-
+ small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 
+ 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mtd-q1-2027-08-07@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Quarterly update deadline: Making Tax Digital (2027 to 2028\, first
+  update)
+DESCRIPTION:Send the update from your software. It falls on a Saturday\, so
+  do it that week.\nStart 2 weeks before\, by 24 July.\nWho it affects: Sol
+ e traders and landlords using Making Tax Digital for Income Tax.\nSource: 
+ https://www.gov.uk/guidance/use-making-tax-digital-for-income-tax/send-qua
+ rterly-updates\nFrom https://digitalcaveuk.github.io/uk-small-business-dat
+ es-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:summer-2027-08-30@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Summer bank holiday (England\, Wales\, NI)
+DESCRIPTION:Set special hours on your Google Business Profile\, even if unc
+ hanged\, and remove any website notice afterwards.\nStart 2 weeks before\,
+  by 16 August.\nWho it affects: All businesses.\nSource: https://www.gov.u
+ k/bank-holidays\nFrom https://digitalcaveuk.github.io/uk-small-business-da
+ tes-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:term-autumn-2027-09-02@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Autumn school term starts (Birmingham and Coventry council schools)
+DESCRIPTION:Replace summer hours and offers with term-time ones on your web
+ site and Business Profile.\nStart 2 weeks before\, by 19 August.\nWho it a
+ ffects: Family\, leisure\, childcare and retail businesses.\nSource: https
+ ://www.birmingham.gov.uk/info/20014/schools_and_learning/685/school_term_d
+ ates\nFrom https://digitalcaveuk.github.io/uk-small-business-dates-2027/ (
+ CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sa-register-2027-10-05@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Tell HMRC if you need to send a tax return for the first time
+DESCRIPTION:Register for Self Assessment if you have not sent a return befo
+ re.\nStart 6 weeks before\, by 24 August.\nWho it affects: New sole trader
+ s\, landlords and others who must file.\nSource: https://www.gov.uk/self-a
+ ssessment-tax-returns/deadlines\nFrom https://digitalcaveuk.github.io/uk-s
+ mall-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2
+ 026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ht-oct-2027-10-25@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271030
+SUMMARY:October half term (Birmingham and Coventry council schools)
+DESCRIPTION:Publish half term activities\, hours and booking links.\nStart 
+ 4 weeks before\, by 27 September.\nWho it affects: Family\, leisure\, chil
+ dcare and retail businesses.\nSource: https://www.birmingham.gov.uk/info/2
+ 0014/schools_and_learning/685/school_term_dates\nFrom https://digitalcaveu
+ k.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Check
+ ed 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-10-29@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali
+DESCRIPTION:Put order cut-off dates for sweets\, gifts and catering on the 
+ page. Start adverts early.\nStart 5 weeks before\, by 24 September.\nWho i
+ t affects: Restaurants\, cafes\, caterers and food shops\, gift\, clothing
+  and event businesses.\nSource: https://utilities.cept.gov.in/dop/pdfbind.
+ ashx?id=15435\nFrom https://digitalcaveuk.github.io/uk-small-business-date
+ s-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:clocks-back-2027-10-31@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Clocks go back 1 hour (2am)
+DESCRIPTION:Change winter opening hours on your profile and website. Check 
+ booking slots.\nStart 1 week before\, by 24 October.\nWho it affects: Busi
+ nesses with outdoor or evening trade.\nSource: https://www.gov.uk/when-do-
+ the-clocks-change\nFrom https://digitalcaveuk.github.io/uk-small-business-
+ dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:halloween-2027-10-31@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Halloween
+DESCRIPTION:Publish event times and tickets. Add an event post\, then take 
+ the page banner down on 1 November.\nStart 5 weeks before\, by 26 Septembe
+ r.\nWho it affects: Shops\, online sellers and gift services\, food\, leis
+ ure and family venues.\nSource: https://www.gca.cards/events/category/indu
+ stry-events/card-sending-occasions/\nFrom https://digitalcaveuk.github.io/
+ uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 Decemb
+ er 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mtd-q2-2027-11-07@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Quarterly update deadline: Making Tax Digital (2027 to 2028\, secon
+ d update)
+DESCRIPTION:Send the update from your software. It falls on a Sunday\, so d
+ o it before the weekend.\nStart 2 weeks before\, by 24 October.\nWho it af
+ fects: Sole traders and landlords using Making Tax Digital for Income Tax.
+ \nSource: https://www.gov.uk/guidance/use-making-tax-digital-for-income-ta
+ x/send-quarterly-updates\nFrom https://digitalcaveuk.github.io/uk-small-bu
+ siness-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blackfriday-2027-11-26@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Black Friday (day after US Thanksgiving)
+DESCRIPTION:Build the offer page and adverts early. State start and end tim
+ es\, stock limits and returns terms.\nStart 6 weeks before\, by 15 October
+ .\nWho it affects: Shops\, online sellers and gift services.\nSource: http
+ s://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/\nFrom ht
+ tps://digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, D
+ igitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyber-2027-11-29@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Cyber Monday
+DESCRIPTION:Test checkout and forms. Set the offer end date in your post an
+ d remove it when it ends.\nStart 6 weeks before\, by 18 October.\nWho it a
+ ffects: Online sellers and service businesses.\nSource: https://www.opm.go
+ v/policy-data-oversight/pay-leave/federal-holidays/\nFrom https://digitalc
+ aveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). C
+ hecked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:standrew-2027-11-30@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:St Andrew's Day bank holiday (Scotland)
+DESCRIPTION:Set special hours on your Google Business Profile\, even if unc
+ hanged\, and remove any website notice afterwards.\nStart 2 weeks before\,
+  by 16 November.\nWho it affects: Businesses in or serving Scotland.\nSour
+ ce: https://www.gov.uk/bank-holidays\nFrom https://digitalcaveuk.github.io
+ /uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 Decem
+ ber 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:xmas-hol-2027-12-20@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20280104
+SUMMARY:School Christmas holiday (Birmingham and Coventry council schools)
+DESCRIPTION:Publish holiday hours and activities before term ends on 17 Dec
+ ember.\nStart 5 weeks before\, by 15 November.\nWho it affects: Family\, l
+ eisure\, childcare and retail businesses.\nSource: https://www.birmingham.
+ gov.uk/info/20014/schools_and_learning/685/school_term_dates\nFrom https:/
+ /digitalcaveuk.github.io/uk-small-business-dates-2027/ (CC BY 4.0\, Digita
+ lCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hanukkah-2027-12-24@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20280102
+SUMMARY:Hanukkah begins at sundown
+DESCRIPTION:Share any menus\, orders or event times before the last working
+  day.\nStart 3 weeks before\, by 3 December.\nWho it affects: Restaurants\
+ , cafes\, caterers and food shops\, gift shops and employers.\nSource: htt
+ ps://www.hebcal.com/holidays/chanukah-2027\nFrom https://digitalcaveuk.git
+ hub.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31
+  December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-2027-12-25@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day (a Saturday)
+DESCRIPTION:Put last order dates on your site from November\, as carriers p
+ ublish them. Set special hours.\nStart 8 weeks before\, by 30 October.\nWh
+ o it affects: All businesses.\nSource: https://www.gca.cards/events/catego
+ ry/industry-events/card-sending-occasions/\nFrom https://digitalcaveuk.git
+ hub.io/uk-small-business-dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31
+  December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:xmas-sub-2027-12-27@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Bank holiday for Christmas Day (substitute day)
+DESCRIPTION:Set special hours on your Google Business Profile\, even if unc
+ hanged\, and remove any website notice afterwards.\nStart 4 weeks before\,
+  by 29 November.\nWho it affects: All businesses.\nSource: https://www.gov
+ .uk/bank-holidays\nFrom https://digitalcaveuk.github.io/uk-small-business-
+ dates-2027/ (CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boxing-sub-2027-12-28@digitalcaveuk.github.io
+DTSTAMP:20261231T230000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Bank holiday for Boxing Day (substitute day)
+DESCRIPTION:Set special hours\, including 3 January 2028\, also a bank holi
+ day. Plan when the notice comes down.\nStart 4 weeks before\, by 30 Novemb
+ er.\nWho it affects: All businesses.\nSource: https://www.gov.uk/bank-holi
+ days\nFrom https://digitalcaveuk.github.io/uk-small-business-dates-2027/ (
+ CC BY 4.0\, DigitalCave). Checked 31 December 2026.
+URL:https://digitalcaveuk.github.io/uk-small-business-dates-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
