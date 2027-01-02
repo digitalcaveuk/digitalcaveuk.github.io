@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Image formats in plain terms: JPEG, PNG, WebP and AVIF | DigitalCave</title>
-<meta name="description" content="Which image format to use on a website, and six steps that keep pictures light without visible loss.">
+<meta name="description" content="Which image format to use for photos, logos and screenshots on a website, with a resizing example, the HTML to copy and the mistakes that slow pages down.">
 <meta name="author" content="Rocky V">
 <link rel="canonical" href="https://digitalcaveuk.github.io/image-formats-jpeg-webp-avif/">
 <link rel="icon" href="../favicon.png" type="image/png">
 <meta property="og:title" content="Image formats in plain terms: JPEG, PNG, WebP and AVIF">
-<meta property="og:description" content="Which image format to use on a website, and six steps that keep pictures light without visible loss.">
+<meta property="og:description" content="Which image format to use for photos, logos and screenshots on a website, with a resizing example, the HTML to copy and the mistakes that slow pages down.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://digitalcaveuk.github.io/image-formats-jpeg-webp-avif/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Image formats in plain terms: JPEG, PNG, WebP and AVIF","description":"Which image format to use on a website, and six steps that keep pictures light without visible loss.","datePublished":"2026-12-31","dateModified":"2026-12-31","inLanguage":"en-GB","mainEntityOfPage":"https://digitalcaveuk.github.io/image-formats-jpeg-webp-avif/","author":{"@type":"Person","name":"Rocky V","jobTitle":"Head of Operations","worksFor":{"@type":"Organization","name":"DigitalCave","url":"https://digitalcave.uk"}},"publisher":{"@type":"Organization","name":"DigitalCave","url":"https://digitalcave.uk"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Image formats in plain terms: JPEG, PNG, WebP and AVIF","description":"Which image format to use for photos, logos and screenshots on a website, with a resizing example, the HTML to copy and the mistakes that slow pages down.","datePublished":"2026-12-31","dateModified":"2027-01-02","inLanguage":"en-GB","mainEntityOfPage":"https://digitalcaveuk.github.io/image-formats-jpeg-webp-avif/","author":{"@type":"Person","name":"Rocky V","jobTitle":"Head of Operations","worksFor":{"@type":"Organization","name":"DigitalCave","url":"https://digitalcave.uk"}},"publisher":{"@type":"Organization","name":"DigitalCave","url":"https://digitalcave.uk"}}</script>
 <style>
   :root {
     --navy: #0b1a33;
@@ -87,6 +87,9 @@
   .answer { background: var(--soft); border-left: 4px solid var(--blue); padding: 16px 20px; border-radius: 6px; margin: 0 0 28px; }
   .article h2 { margin-top: 36px; }
   .article li { margin-bottom: 10px; }
+  .article pre { background: var(--soft); padding: 14px 16px; border-radius: 6px; overflow-x: auto; white-space: pre-wrap; font-size: 15px; }
+  .article code { overflow-wrap: anywhere; }
+  .article pre code { overflow-wrap: normal; }
 </style>
 </head>
 <body>
@@ -99,25 +102,44 @@
 </header>
 <main id="main" class="article">
 <h1>Image formats in plain terms: JPEG, PNG, WebP and AVIF</h1>
-<p class="byline">By Rocky V, Head of Operations at DigitalCave · 31 December 2026</p>
-<p>Images are usually the heaviest part of a page. Choosing the right format can cut load time without any visible loss.</p>
+<p class="byline">By Rocky V, Head of Operations at DigitalCave · Updated 2 January 2027</p>
+<p>Images are often the heaviest part of a page. The right size and format can cut load time without any loss you would notice.</p>
 <h2>The formats</h2>
 <ul>
-<li><strong>JPEG:</strong> best for photos. Small files, supported everywhere.</li>
-<li><strong>PNG:</strong> best for logos, screenshots and images with sharp edges or transparency. Larger files.</li>
-<li><strong>WebP:</strong> a modern format that is usually smaller than JPEG or PNG at similar quality. Supported by current browsers.</li>
-<li><strong>AVIF:</strong> often smaller still, though slower to create. Support is wide in current browsers.</li>
-<li><strong>SVG:</strong> best for logos and icons, because it is code and scales perfectly.</li>
+<li><strong>JPEG:</strong> for photos. Small files, supported everywhere.</li>
+<li><strong>PNG:</strong> for screenshots and images with sharp edges or transparency. Larger files.</li>
+<li><strong>WebP:</strong> a newer format that is usually smaller than JPEG or PNG at similar quality.</li>
+<li><strong>AVIF:</strong> often smaller still. Current browsers support it, but older ones may not, so offer a fallback.</li>
+<li><strong>SVG:</strong> for logos and icons, because it stays sharp at any size.</li>
 </ul>
+<p>MDN keeps a <a href="https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types">list of image file types</a> with browser support for each.</p>
 <h2>A practical approach</h2>
 <ol>
 <li>Keep a high quality original of every image.</li>
-<li>Resize to the largest width it will be shown at, not the camera size.</li>
-<li>Export photos as WebP or JPEG at a moderate quality setting and compare.</li>
+<li>Resize to suit the largest width it will be shown at, not the camera size.</li>
+<li>Export photos as WebP or JPEG at a moderate quality setting and compare by eye.</li>
 <li>Use SVG for the logo wherever possible.</li>
 <li>Add width and height attributes so the page does not jump when images load.</li>
-<li>Load images below the fold lazily.</li>
+<li>Load images further down the page lazily.</li>
 </ol>
+<h2>Worked example (invented)</h2>
+<p>A joiner has a phone photo of an oak worktop, 4032 by 3024 pixels. The website shows it no wider than 800 pixels. Saving it at 1600 by 1200 keeps it sharp on high resolution screens and leaves about six times fewer pixels to download, before you even change the format. The file is then exported as <code>oak-kitchen-worktop.webp</code> and added like this:</p>
+<pre><code>&lt;img src="oak-kitchen-worktop.webp"
+     width="800" height="600" loading="lazy"
+     alt="Oak worktop fitted around a white sink"&gt;</code></pre>
+<p>To offer AVIF with a WebP fallback:</p>
+<pre><code>&lt;picture&gt;
+  &lt;source srcset="oak-kitchen-worktop.avif" type="image/avif"&gt;
+  &lt;img src="oak-kitchen-worktop.webp" width="800" height="600"
+       alt="Oak worktop fitted around a white sink"&gt;
+&lt;/picture&gt;</code></pre>
+<p>Most website builders write this code for you. Your part is to upload a sensibly sized file, give it a clear name and fill in the description box.</p>
+<h2>The common mistakes</h2>
+<ul>
+<li>Lazy loading the big picture at the top. It delays the first thing visitors see. web.dev explains <a href="https://web.dev/articles/browser-level-image-lazy-loading">when to use lazy loading</a>.</li>
+<li>Changing <code>.jpg</code> to <code>.webp</code> in the file name. That does not convert the image. Export it again from an image editor.</li>
+<li>Saving a photo as PNG, which usually makes a much bigger file for no visible gain.</li>
+</ul>
 <p>Google's <a href="https://web.dev/learn/images">web.dev image guide</a> explains each step in depth. Check the heaviest images in PageSpeed Insights first, and fix those before anything else.</p>
 <p>Lighter images also help landing pages load faster. Whether a page loads quickly on a phone is one of the points in our <a href="https://digitalcave.uk/ppc-service-birmingham">free PPC review</a>.</p>
 <h2>Related guides</h2>
@@ -129,7 +151,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 DigitalCave. Written by Rocky V for DigitalCave, an all-in-one web design, SEO and digital marketing agency based in the West Midlands, serving Birmingham, Coventry and the UK.</p>
+    <p>&copy; 2027 DigitalCave. Written by Rocky V for DigitalCave, an all-in-one web design, SEO and digital marketing agency based in the West Midlands, serving Birmingham, Coventry and the UK.</p>
   </div>
 </footer>
 </body>

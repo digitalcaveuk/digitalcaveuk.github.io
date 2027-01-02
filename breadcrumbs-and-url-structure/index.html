@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Breadcrumbs and URL structure for a small site | DigitalCave</title>
-<meta name="description" content="A clean URL structure helps visitors and search engines understand how a site fits together. Small sites rarely need anything complicated.">
+<meta name="description" content="How to tidy the web addresses on a small site and add a breadcrumb trail, with a before and after example, the code and the mistake that loses visitors.">
 <meta name="author" content="Rocky V">
 <link rel="canonical" href="https://digitalcaveuk.github.io/breadcrumbs-and-url-structure/">
 <link rel="icon" href="../favicon.png" type="image/png">
 <meta property="og:title" content="Breadcrumbs and URL structure for a small site">
-<meta property="og:description" content="A clean URL structure helps visitors and search engines understand how a site fits together. Small sites rarely need anything complicated.">
+<meta property="og:description" content="How to tidy the web addresses on a small site and add a breadcrumb trail, with a before and after example, the code and the mistake that loses visitors.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://digitalcaveuk.github.io/breadcrumbs-and-url-structure/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Breadcrumbs and URL structure for a small site", "description": "A clean URL structure helps visitors and search engines understand how a site fits together. Small sites rarely need anything complicated.", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "inLanguage": "en-GB", "mainEntityOfPage": "https://digitalcaveuk.github.io/breadcrumbs-and-url-structure/", "author": {"@type": "Person", "name": "Rocky V", "jobTitle": "Head of Operations", "worksFor": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}, "publisher": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Breadcrumbs and URL structure for a small site", "description": "How to tidy the web addresses on a small site and add a breadcrumb trail, with a before and after example, the code and the mistake that loses visitors.", "datePublished": "2026-12-02", "dateModified": "2027-01-02", "inLanguage": "en-GB", "mainEntityOfPage": "https://digitalcaveuk.github.io/breadcrumbs-and-url-structure/", "author": {"@type": "Person", "name": "Rocky V", "jobTitle": "Head of Operations", "worksFor": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}, "publisher": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}</script>
 <style>
   :root {
     --navy: #0b1a33;
@@ -87,6 +87,9 @@
   .answer { background: var(--soft); border-left: 4px solid var(--blue); padding: 16px 20px; border-radius: 6px; margin: 0 0 28px; }
   .article h2 { margin-top: 36px; }
   .article li { margin-bottom: 10px; }
+  .article pre { background: var(--soft); padding: 14px 16px; border-radius: 6px; overflow-x: auto; white-space: pre-wrap; font-size: 15px; }
+  .article code { overflow-wrap: anywhere; }
+  .article pre code { overflow-wrap: normal; }
 </style>
 </head>
 <body>
@@ -99,24 +102,51 @@
 </header>
 <main id="main" class="article">
 <h1>Breadcrumbs and URL structure for a small site</h1>
-<p class="byline">By Rocky V, Head of Operations at DigitalCave · 2 December 2026</p>
+<p class="byline">By Rocky V, Head of Operations at DigitalCave · Updated 2 January 2027</p>
 <p>A clean URL structure helps visitors and search engines understand how a site fits together. Small sites rarely need anything complicated.</p>
 <h2>URL rules of thumb</h2>
 <ul>
-<li>Short, lowercase, words separated by hyphens: <code>/boiler-repair</code>.</li>
-<li>Describe the page, not the date or an ID number.</li>
-<li>Group related pages under a parent only when the grouping is real: <code>/services/boiler-repair</code>.</li>
+<li>Use short, readable words: <code>/boiler-repair</code>, not <code>/index.php?id=47</code>.</li>
+<li>Separate words with hyphens, not underscores. Google's <a href="https://developers.google.com/search/docs/crawling-indexing/url-structure">URL structure guidance</a> recommends this.</li>
+<li>Keep to lower case. Google treats <code>/Boilers</code> and <code>/boilers</code> as two different addresses.</li>
+<li>Group pages under a parent only when the group is real: <code>/services/boiler-repair</code>.</li>
 <li>Once a page is live, do not change its address without a redirect.</li>
 </ul>
+<h2>Worked example (invented)</h2>
+<p>Example Plumbing has three addresses that grew up by accident:</p>
+<ul>
+<li><code>/Our_Services</code> becomes <code>/services</code></li>
+<li><code>/index.php?id=47</code> becomes <code>/services/boiler-repair</code></li>
+<li><code>/new-page-2</code> becomes <code>/services/radiator-fitting</code></li>
+</ul>
+<p>Each old address gets a permanent (301) redirect to its new one, and the menu links are changed to point straight at the new address.</p>
 <h2>Breadcrumbs</h2>
-<p>A breadcrumb trail ("Home &gt; Services &gt; Boiler repair") shows visitors where they are and gives search engines a clear path. Add them on deeper pages if your theme supports it, and mark them up with structured data only if it matches what is visible.</p>
+<p>A breadcrumb trail shows visitors where they are, for example "Home &gt; Services &gt; Boiler repair". Each step except the last is a link.</p>
+<p>You can also describe the trail to Google with structured data. This is the code for the example above:</p>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home",
+     "item": "https://www.example.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Services",
+     "item": "https://www.example.com/services"},
+    {"@type": "ListItem", "position": 3, "name": "Boiler repair"}
+  ]
+}
+&lt;/script&gt;</code></pre>
+<p>Google's <a href="https://developers.google.com/search/docs/appearance/structured-data/breadcrumb">breadcrumb documentation</a> asks for at least two items, and the last one does not need its own address. It also says the breadcrumb feature in results is available on desktop, so do not expect to see the trail in a search on your phone.</p>
 <h2>Check your site</h2>
 <ol>
 <li>List your ten most important pages and their addresses.</li>
-<li>Look for duplicates (<code>/boiler-repair</code> and <code>/boiler-repair-2</code>).</li>
-<li>Look for long strings of parameters in the address.</li>
-<li>Fix the worst offenders with redirects, never by deleting pages.</li>
+<li>Look for duplicates, such as <code>/boiler-repair</code> and <code>/boiler-repair-2</code>.</li>
+<li>Look for long strings of letters, numbers and symbols after a question mark.</li>
+<li>Decide which of each duplicate pair you are keeping, and redirect the other to it.</li>
+<li>Click your breadcrumbs on a phone and check each step goes where it says.</li>
 </ol>
+<h2>The common mistake</h2>
+<p>Renaming addresses just to make them look tidier, then forgetting the redirects. Old links, bookmarks and search results now lead to an error page. If an address is readable and working, leave it alone. A slightly long address does far less harm than a broken one.</p>
 <p>Structure is one of the foundations of our <a href="https://digitalcave.uk/seo">SEO</a> audits, and Birmingham businesses can read about our <a href="https://digitalcave.uk/seo-company-birmingham">SEO support in Birmingham</a>.</p>
 <p><em>Rocky V is Head of Operations at DigitalCave, an all-in-one web design, SEO and digital marketing agency in the West Midlands, serving Birmingham, Coventry and the UK.</em></p>
 <h2>Related guides</h2>
@@ -130,7 +160,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 DigitalCave. Written by Rocky V for DigitalCave, an all-in-one web design, SEO and digital marketing agency based in the West Midlands, serving Birmingham, Coventry and the UK.</p>
+    <p>&copy; 2027 DigitalCave. Written by Rocky V for DigitalCave, an all-in-one web design, SEO and digital marketing agency based in the West Midlands, serving Birmingham, Coventry and the UK.</p>
   </div>
 </footer>
 </body>

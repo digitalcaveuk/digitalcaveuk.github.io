@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A ten-point accessibility check that also helps your enquiries | DigitalCave</title>
-<meta name="description" content="A half hour accessibility check for small business websites that uses only a browser, and why the same fixes help more visitors become enquiries.">
+<title>Accessible forms: a ten-point check | DigitalCave</title>
+<meta name="description" content="Ten checks for contact, booking and enquiry forms, from labels and errors to time limits and phone keypads, each tied to its WCAG 2.2 success criterion.">
 <meta name="author" content="Rocky V">
 <link rel="canonical" href="https://digitalcaveuk.github.io/accessibility-ten-point-check/">
 <link rel="icon" href="../favicon.png" type="image/png">
-<meta property="og:title" content="A ten-point accessibility check that also helps your enquiries">
-<meta property="og:description" content="A half hour accessibility check for small business websites that uses only a browser, and why the same fixes help more visitors become enquiries.">
+<meta property="og:title" content="Accessible forms, bookings and enquiries: a ten-point check">
+<meta property="og:description" content="Ten checks for contact, booking and enquiry forms, from labels and errors to time limits and phone keypads, each tied to its WCAG 2.2 success criterion.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://digitalcaveuk.github.io/accessibility-ten-point-check/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A ten-point accessibility check that also helps your enquiries", "description": "A half hour accessibility check for small business websites that uses only a browser, and why the same fixes help more visitors become enquiries.", "datePublished": "2026-11-28", "dateModified": "2026-11-28", "inLanguage": "en-GB", "mainEntityOfPage": "https://digitalcaveuk.github.io/accessibility-ten-point-check/", "author": {"@type": "Person", "name": "Rocky V", "jobTitle": "Head of Operations", "worksFor": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}, "publisher": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Accessible forms, bookings and enquiries: a ten-point check", "description": "Ten checks for contact, booking and enquiry forms, from labels and errors to time limits and phone keypads, each tied to its WCAG 2.2 success criterion.", "datePublished": "2026-11-28", "dateModified": "2027-01-02", "inLanguage": "en-GB", "mainEntityOfPage": "https://digitalcaveuk.github.io/accessibility-ten-point-check/", "author": {"@type": "Person", "name": "Rocky V", "jobTitle": "Head of Operations", "worksFor": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}, "publisher": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}</script>
 <style>
   :root {
     --navy: #0b1a33;
@@ -87,6 +87,9 @@
   .answer { background: var(--soft); border-left: 4px solid var(--blue); padding: 16px 20px; border-radius: 6px; margin: 0 0 28px; }
   .article h2 { margin-top: 36px; }
   .article li { margin-bottom: 10px; }
+  .article pre { background: var(--soft); padding: 14px 16px; border-radius: 6px; overflow-x: auto; white-space: pre-wrap; font-size: 15px; }
+  .article code { overflow-wrap: anywhere; }
+  .article pre code { overflow-wrap: normal; }
 </style>
 </head>
 <body>
@@ -98,26 +101,35 @@
   </div>
 </header>
 <main id="main" class="article">
-<h1>A ten-point accessibility check that also helps your enquiries</h1>
-<p class="byline">By Rocky V, Head of Operations at DigitalCave · 28 November 2026</p>
-<p>Accessibility sounds like a specialist topic, but most of the basics are the same things that make a small business site easier for everyone to use, including people on a bright phone screen or a slow connection. Here is a check you can run in half an hour with nothing more than a browser.</p>
+<h1>Accessible forms, bookings and enquiries: a ten-point check</h1>
+<p class="byline">By Rocky V, Head of Operations at DigitalCave · Updated 2 January 2027</p>
+<p>A form is where a visitor turns into a booking or an enquiry, and where a small fault can stop them. These ten checks cover forms only. The number after each point is the success criterion in <a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2</a>, the W3C's accessibility standard, with its level (A or AA) in brackets.</p>
 <h2>The ten points</h2>
 <ol>
-<li><strong>Zoom to 200%.</strong> Use the browser zoom. Text should reflow, and nothing should overlap or disappear.</li>
-<li><strong>Tab through the page.</strong> Press Tab repeatedly. You should be able to reach every link, button and form field, in a sensible order, and see where you are.</li>
-<li><strong>Contrast.</strong> Grey text on a white background looks neat and is often too faint. Body text should be clearly readable, including outdoors on a phone.</li>
-<li><strong>Descriptive links.</strong> "Click here" tells a screen reader user nothing. Use "see our pricing guide" or "book a call".</li>
-<li><strong>Alt text on meaningful images.</strong> Describe what the image shows in a short sentence. Purely decorative images can have empty alt text.</li>
-<li><strong>Headings in order.</strong> One main heading, then sections in a logical sequence. Do not pick heading levels for their size.</li>
-<li><strong>Form labels.</strong> Each field needs a visible label, not just placeholder text that vanishes when typing starts.</li>
-<li><strong>Error messages.</strong> If a form fails, say what went wrong and where, in words.</li>
-<li><strong>Video and audio.</strong> Provide captions or a short text version of anything important.</li>
-<li><strong>Touch targets.</strong> Buttons and links on mobile should be large enough to tap without hitting the neighbour.</li>
+<li><strong>Every field has a visible label joined to it in the code.</strong> Test: tap the label and the cursor should jump into the box. <em>1.3.1 (A), 3.3.2 (A)</em></li>
+<li><strong>Say what you need before it is typed.</strong> Mark required or optional fields in words, and show any format, such as "Date, for example 14 06 2027". <em>3.3.2 (A)</em></li>
+<li><strong>Let phones and browsers help.</strong> Set the autocomplete value on name, email, phone and postcode. <em>1.3.5 (AA)</em> Use <code>type="email"</code> and <code>type="tel"</code> so the right keyboard appears. The keypad is good practice, not a WCAG rule.</li>
+<li><strong>Finish the whole form with a keyboard.</strong> Include the date picker, time slots and tick boxes. Choosing from a list should not send you to a new page without warning. <em>2.1.1 (A), 3.2.2 (A)</em></li>
+<li><strong>Keep focus in order and in view.</strong> Tab should move down the form as you read it, with a visible outline that is not completely hidden behind a cookie banner or sticky bar. <em>2.4.3 (A), 2.4.7 (AA), 2.4.11 (AA)</em></li>
+<li><strong>Make controls big enough to tap.</strong> Buttons, time slots and tick boxes should be at least 24 by 24 CSS pixels, or spaced as the criterion allows. Bigger is kinder. <em>2.5.8 (AA)</em></li>
+<li><strong>Explain errors in words.</strong> Name the field and say how to fix it. A red border on its own is not enough. <em>3.3.1 (A), 3.3.3 (AA), 1.4.1 (A)</em></li>
+<li><strong>Do not ask twice, and let people check.</strong> Carry details forward between steps. <em>3.3.7 (A)</em> Before a payment or binding booking, let them review, correct or cancel. <em>3.3.4 (AA)</em></li>
+<li><strong>Do not rush or puzzle people.</strong> If a session or held slot expires, let people switch the limit off, change it or extend it; the criterion has a few narrow exceptions. Logging in should not depend on memory or typing out a puzzle: allow password managers and pasting. <em>2.2.1 (A), 3.3.8 (AA)</em></li>
+<li><strong>Announce the result.</strong> "Thank you, your enquiry has been sent" must reach screen reader users too, not just appear quietly on screen. <em>4.1.3 (AA)</em></li>
 </ol>
+<h2>Worked example (invented): a table booking</h2>
+<p>A visitor to a made-up restaurant leaves out the phone number and types a date in the past.</p>
+<ul>
+<li><strong>Poor:</strong> "Error. Invalid input." The boxes turn red and the form empties.</li>
+<li><strong>Better:</strong> "2 things need fixing. Phone number: enter a number we can ring about your table. Date: choose today or a later date."</li>
+</ul>
+<p>The better version keeps what was typed, puts each message beside its field and links the summary at the top to it. Here is a labelled phone field to copy:</p>
+<pre><code>&lt;label for="phone"&gt;Phone number (required)&lt;/label&gt;
+&lt;input id="phone" name="phone" type="tel" autocomplete="tel" required&gt;</code></pre>
+<h2>The common mistake</h2>
+<p>Using the grey text inside the box as the label. It disappears as soon as someone types, so they cannot check what the box was for. The W3C's <a href="https://www.w3.org/WAI/tutorials/forms/instructions/">forms tutorial</a> says placeholder text is not a replacement for a label.</p>
 <h2>Why this matters for the business</h2>
-<p>A form that works with a keyboard and clear labels gets completed more often. A page with readable text and sensible headings is easier for search engines to understand, too. The <a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/">W3C introduction to accessibility</a> is a good plain starting point if you want the reasoning behind each point.</p>
-<h2>Where to start</h2>
-<p>Fix the contact form and the main call to action first, because those protect enquiries. Then work through headings and link text, which take minutes and help every page.</p>
+<p>A form that works with a keyboard and clear labels is easier for everyone to complete, including someone filling it in one-handed on a bus. The <a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/">W3C introduction to accessibility</a> is a good starting point if you want the reasoning. These ten points are a practical check, not a full audit of your site.</p>
 <p>If you are planning a rebuild, ask your supplier how these points are covered. A good <a href="https://digitalcave.uk/web-design-service-birmingham">Birmingham web design agency</a> will build them in from the start rather than adding them afterwards.</p>
 <p>Our <a href="https://digitalcave.uk/web-design">web design services</a> page explains how we approach a build, from planning to launch.</p>
 <p><em>Rocky V is Head of Operations at DigitalCave, an all-in-one web design, SEO and digital marketing agency in the West Midlands, serving Birmingham, Coventry and the UK.</em></p>
@@ -131,7 +143,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 DigitalCave. Written by Rocky V for DigitalCave, an all-in-one web design, SEO and digital marketing agency based in the West Midlands, serving Birmingham, Coventry and the UK.</p>
+    <p>&copy; 2027 DigitalCave. Written by Rocky V for DigitalCave, an all-in-one web design, SEO and digital marketing agency based in the West Midlands, serving Birmingham, Coventry and the UK.</p>
   </div>
 </footer>
 </body>

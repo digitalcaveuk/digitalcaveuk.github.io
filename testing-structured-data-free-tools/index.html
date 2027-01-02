@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Testing your structured data with free tools: a short routine | DigitalCave</title>
-<meta name="description" content="A short routine for testing structured data with free tools after any change to your website.">
+<meta name="description" content="Test structured data with Google's Rich Results Test and the Schema.org validator, with a broken code example, the fix and what a pass does not prove.">
 <meta name="author" content="Rocky V">
 <link rel="canonical" href="https://digitalcaveuk.github.io/testing-structured-data-free-tools/">
 <link rel="icon" href="../favicon.png" type="image/png">
 <meta property="og:title" content="Testing your structured data with free tools: a short routine">
-<meta property="og:description" content="A short routine for testing structured data with free tools after any change to your website.">
+<meta property="og:description" content="Test structured data with Google's Rich Results Test and the Schema.org validator, with a broken code example, the fix and what a pass does not prove.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://digitalcaveuk.github.io/testing-structured-data-free-tools/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Testing your structured data with free tools: a short routine", "description": "A short routine for testing structured data with free tools after any change to your website.", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "inLanguage": "en-GB", "mainEntityOfPage": "https://digitalcaveuk.github.io/testing-structured-data-free-tools/", "author": {"@type": "Person", "name": "Rocky V", "jobTitle": "Head of Operations", "worksFor": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}, "publisher": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Testing your structured data with free tools: a short routine", "description": "Test structured data with Google's Rich Results Test and the Schema.org validator, with a broken code example, the fix and what a pass does not prove.", "datePublished": "2026-12-30", "dateModified": "2027-01-02", "inLanguage": "en-GB", "mainEntityOfPage": "https://digitalcaveuk.github.io/testing-structured-data-free-tools/", "author": {"@type": "Person", "name": "Rocky V", "jobTitle": "Head of Operations", "worksFor": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}, "publisher": {"@type": "Organization", "name": "DigitalCave", "url": "https://digitalcave.uk"}}</script>
 <style>
   :root {
     --navy: #0b1a33;
@@ -87,6 +87,9 @@
   .answer { background: var(--soft); border-left: 4px solid var(--blue); padding: 16px 20px; border-radius: 6px; margin: 0 0 28px; }
   .article h2 { margin-top: 36px; }
   .article li { margin-bottom: 10px; }
+  .article pre { background: var(--soft); padding: 14px 16px; border-radius: 6px; overflow-x: auto; white-space: pre-wrap; font-size: 15px; }
+  .article code { overflow-wrap: anywhere; }
+  .article pre code { overflow-wrap: normal; }
 </style>
 </head>
 <body>
@@ -99,26 +102,45 @@
 </header>
 <main id="main" class="article">
 <h1>Testing your structured data with free tools: a short routine</h1>
-<p class="byline">By Rocky V, Head of Operations at DigitalCave · 30 December 2026</p>
-<p>Structured data is code that describes your page to search engines, such as your business details or FAQs. A mistake can stop it being used, so test it after any change.</p>
+<p class="byline">By Rocky V, Head of Operations at DigitalCave · Updated 2 January 2027</p>
+<p>Structured data is code that describes your page to search engines, such as your business name, address and opening hours. A small mistake can stop it being read, so test it after any change.</p>
+<h2>Two free tools</h2>
+<ul>
+<li>Google's <a href="https://search.google.com/test/rich-results">Rich Results Test</a> shows which of Google's special result types your page can be read for.</li>
+<li>The <a href="https://validator.schema.org/">Schema.org validator</a> reads all types, including ones Google has no special result for.</li>
+</ul>
 <h2>The routine</h2>
 <ol>
-<li>Open Google's <a href="https://search.google.com/test/rich-results">Rich Results Test</a>.</li>
-<li>Enter the address of one page and run the test.</li>
-<li>Look at the detected items, such as Organization, LocalBusiness or FAQ.</li>
-<li>Read any errors first, then warnings. Errors need fixing; warnings are optional.</li>
-<li>Compare the data to the visible page: the name, address, hours and links must match what visitors see.</li>
+<li>Open the Rich Results Test, paste the full address of one page and run it. You can also choose to paste code, which is handy before it goes live.</li>
+<li>Check the detected items, for example Local business, Organization or Breadcrumb.</li>
+<li>Fix errors first. Then read the warnings, which are usually missing extras.</li>
+<li>Compare the data with the visible page: name, address, hours and links must match what visitors see.</li>
+<li>Repeat for one page of each type, such as home, contact and a service page.</li>
 </ol>
-<h2>Common problems</h2>
+<p>Do not go looking for an FAQ result: Google retired that result type from Search in May 2026.</p>
+<h2>Worked example (invented)</h2>
+<p>A made-up cafe edits its opening hours by hand, and the test reports that the code could not be read. Here is the cause:</p>
+<pre><code>{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Example Cafe"
+  "openingHours": "Mo-Sa 08:00-16:00"
+}</code></pre>
+<p>There is no comma after <code>"Example Cafe"</code>. The fixed lines are:</p>
+<pre><code>  "name": "Example Cafe",
+  "openingHours": "Mo-Sa 08:00-16:00"</code></pre>
+<p>Paste the corrected block back into the tool and run it again. It may still ask for details such as the address. Add the ones that are true and shown on the page.</p>
+<h2>The common mistake</h2>
+<p>Treating a pass as the end of the job. The tools check that the code can be read. They cannot know that you moved, changed your hours or never offered the service you marked up. Google's <a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies">structured data guidelines</a> say not to mark up content that readers cannot see, and that a correct result is not a promise that anything special will appear in search.</p>
+<p>Other faults worth looking for:</p>
 <ul>
-<li>The business name differs from the one on your Google Business Profile.</li>
-<li>Missing commas or brackets after someone edited the code by hand.</li>
-<li>Markup for content that is not on the page.</li>
-<li>Old addresses or opening hours left behind.</li>
+<li>A business name that differs from the one on your Google Business Profile.</li>
+<li>Two plugins each adding their own copy of your business details, with different values.</li>
+<li>An old address or old hours left behind after a move.</li>
 </ul>
 <p>If the markup for your business details is broken, our free <a href="../free-tools/local-business-schema-maker/">local business schema maker</a> can write a fresh copy for you to test.</p>
 <h2>Keep a record</h2>
-<p>Write the date, the page and the result in your change log. Re-test after a theme change, a plugin update or a redesign.</p>
+<p>Write the date, the page and the result in your change log. Test again after a theme change, a plugin update or a redesign.</p>
 <p>Our page on <a href="https://digitalcave.uk/seo">how SEO works at DigitalCave</a> explains how we check markup as part of page work.</p>
 <p><em>Rocky V is Head of Operations at DigitalCave, an all-in-one web design, SEO and digital marketing agency in the West Midlands, serving Birmingham, Coventry and the UK.</em></p>
 <h2>Related guides</h2>
@@ -131,7 +153,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; 2026 DigitalCave. Written by Rocky V for DigitalCave, an all-in-one web design, SEO and digital marketing agency based in the West Midlands, serving Birmingham, Coventry and the UK.</p>
+    <p>&copy; 2027 DigitalCave. Written by Rocky V for DigitalCave, an all-in-one web design, SEO and digital marketing agency based in the West Midlands, serving Birmingham, Coventry and the UK.</p>
   </div>
 </footer>
 </body>
